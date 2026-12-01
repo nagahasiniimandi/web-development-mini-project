@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EduSpark - Online Learning</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f3ff;
+        }
+
+        /* Navigation Bar */
+        header {
+            background: #4b36a8;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(120deg, #6846d7, #9b75f5);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: white;
+            color: #4b36a8;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        /* Courses Section */
+        .courses {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            width: 250px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px #ccc;
+        }
+
+        .card h3 {
+            color: #4b36a8;
+            margin-bottom: 15px;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        /* Footer */
+        footer {
+            background: #30216d;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            line-height: 2;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>EduSpark</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Learn. Build. Grow.</h1>
+        <p>Learn Coding, Artificial Intelligence and
+        Technology with EduSpark.</p>
+        <a href="#courses" class="btn">Join Now</a>
+    </section>
+
+    <!-- Courses -->
+    <section class="courses" id="courses">
+        <h2>Our Popular Courses</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="card">
+                <h3>Python Programming</h3>
+                <p>Learn Python from basics to advanced.</p>
+            </div>
+
+            <div class="card">
+                <h3>Artificial Intelligence</h3>
+                <p>Explore AI and Machine Learning.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <h2>Student Testimonials</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <p>"EduSpark improved my coding skills!"</p>
+                <h3>- Rahul</h3>
+            </div>
+
+            <div class="card">
+                <p>"Courses are simple and easy to understand."</p>
+                <h3>- Priya</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>Start Learning Today!</h2>
+        <p>Contact: eduspark@gmail.com</p>
+        <p>© 2026 EduSpark. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
